@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1024"
+   height="256"
+   viewBox="0 0 512 128"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="dir.svg"
+   inkscape:export-filename="dir.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   inkscape:export-batch-name="ytk-transit-colors-l"
+   inkscape:export-batch-path="C:\Users\mitch\git\static-assets"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showgrid="true"
+     inkscape:zoom="0.70710678"
+     inkscape:cx="457.49809"
+     inkscape:cy="20.506097"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g79"
+     inkscape:export-bgcolor="#ffffffff"
+     showguides="false">
+    <inkscape:grid
+       id="grid1"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="1"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="8"
+       enabled="true"
+       visible="true" />
+    <inkscape:grid
+       type="modular"
+       id="grid2"
+       units="px"
+       originx="0"
+       originy="0"
+       spacingx="128"
+       spacingy="128"
+       empcolor="#0047cb"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="0"
+       marginx="0"
+       marginy="0"
+       gapx="0"
+       gapy="0"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g101"
+       inkscape:label="extra">
+      <g
+         id="g79"
+         transform="translate(-512,-1512.5)"
+         style="display:inline"
+         inkscape:label="orange-l">
+        <rect
+           style="fill:#f09f1f;fill-opacity:1;stroke:none;stroke-width:7.99999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect78"
+           width="128"
+           height="128"
+           x="512"
+           y="1512.5" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke-width:9.93743;stroke-dasharray:none"
+           x="574.26746"
+           y="1386.4836"
+           id="text1"
+           transform="scale(0.89331194,1.1194298)"><tspan
+             sodipodi:role="line"
+             id="tspan1"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.93743"
+             x="574.26746"
+             y="1386.4836">ORANGE</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:9.55562;stroke-dasharray:none"
+           x="583.81183"
+           y="1495.9758"
+           id="text1-4"
+           transform="scale(0.93958091,1.0643043)"><tspan
+             sodipodi:role="line"
+             id="tspan1-2"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.55562"
+             x="583.81183"
+             y="1495.9758">East</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:9.55562;stroke-dasharray:none"
+           x="583.81183"
+           y="1533.5588"
+           id="text1-4-2"
+           transform="scale(0.93958091,1.0643043)"><tspan
+             sodipodi:role="line"
+             id="tspan1-2-8"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.55562"
+             x="583.81183"
+             y="1533.5588">West</tspan></text>
+        <g
+           id="g30-24-3"
+           transform="matrix(1.4476867,0,0,1.4476867,460.65408,1495.0426)">
+          <path
+             style="fill:#ffffff;fill-opacity:1;stroke-width:6.01033;stroke-dasharray:none"
+             d="M 57.571791,94.949677 40.993618,83.897562 57.571791,72.845446 Z"
+             id="path39-6-1"
+             sodipodi:nodetypes="cccc" />
+          <path
+             style="fill:#ffffff;fill-opacity:1;stroke-width:6.01033;stroke-dasharray:none"
+             d="M 38.230589,64.556359 49.282704,47.978186 60.33482,64.556359 Z"
+             id="path39-6-1-1"
+             sodipodi:nodetypes="cccc" />
+        </g>
+      </g>
+      <g
+         id="g79-3"
+         transform="translate(-384,-1512.5)"
+         style="display:inline"
+         inkscape:label="orange-r">
+        <rect
+           style="fill:#f09f1f;fill-opacity:1;stroke:none;stroke-width:7.99999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect78-4"
+           width="128"
+           height="128"
+           x="512"
+           y="1512.5" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke-width:9.93743;stroke-dasharray:none"
+           x="574.26746"
+           y="1386.4836"
+           id="text1-46"
+           transform="scale(0.89331194,1.1194298)"><tspan
+             sodipodi:role="line"
+             id="tspan1-0"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.93743"
+             x="574.26746"
+             y="1386.4836">ORANGE</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:9.55562;stroke-dasharray:none"
+           x="554.01141"
+           y="1495.9758"
+           id="text1-4-6"
+           transform="scale(0.93958091,1.0643043)"><tspan
+             sodipodi:role="line"
+             id="tspan1-2-6"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.55562"
+             x="554.01141"
+             y="1495.9758">East</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:9.55562;stroke-dasharray:none"
+           x="549.75421"
+           y="1533.5588"
+           id="text1-4-2-1"
+           transform="scale(0.93958091,1.0643043)"><tspan
+             sodipodi:role="line"
+             id="tspan1-2-8-8"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.55562"
+             x="549.75421"
+             y="1533.5588">West</tspan></text>
+        <g
+           id="g30-24-3-4"
+           transform="matrix(1.4476867,0,0,1.4476867,460.65408,1495.0426)">
+          <path
+             style="fill:#ffffff;fill-opacity:1;stroke-width:6.01033;stroke-dasharray:none"
+             d="M 101.78025,94.949677 118.35843,83.897562 101.78025,72.845446 Z"
+             id="path39-6-1-9"
+             sodipodi:nodetypes="cccc" />
+          <path
+             style="fill:#ffffff;fill-opacity:1;stroke-width:6.01033;stroke-dasharray:none"
+             d="M 99.017225,64.556359 110.06935,47.978186 121.12146,64.556359 Z"
+             id="path39-6-1-1-6"
+             sodipodi:nodetypes="cccc" />
+        </g>
+      </g>
+      <g
+         id="g79-3-6-5"
+         transform="translate(-256,-1512.5)"
+         style="display:inline"
+         inkscape:label="orange-e">
+        <rect
+           style="fill:#f09f1f;fill-opacity:1;stroke:none;stroke-width:7.99999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect78-4-1-7"
+           width="128"
+           height="128"
+           x="512"
+           y="1512.5" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke-width:9.93743;stroke-dasharray:none"
+           x="574.26746"
+           y="1397.2034"
+           id="text1-46-5-5"
+           transform="scale(0.89331194,1.1194298)"><tspan
+             sodipodi:role="line"
+             id="tspan1-0-4-4"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.93743"
+             x="574.26746"
+             y="1397.2034">ORANGE</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:9.55562;stroke-dasharray:none"
+           x="554.01154"
+           y="1522.2839"
+           id="text1-4-2-1-9-1"
+           transform="scale(0.93958091,1.0643043)"><tspan
+             sodipodi:role="line"
+             id="tspan1-2-8-8-7-2"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.55562"
+             x="554.01154"
+             y="1522.2839">East</tspan></text>
+        <g
+           id="g30-24-3-4-3-0"
+           transform="matrix(1.4476867,0,0,1.4476867,460.65408,1483.0426)">
+          <path
+             style="fill:#ffffff;fill-opacity:1;stroke-width:6.01033;stroke-dasharray:none"
+             d="M 101.78025,94.949677 118.35843,83.897562 101.78025,72.845446 Z"
+             id="path39-6-1-9-7-0"
+             sodipodi:nodetypes="cccc" />
+        </g>
+      </g>
+      <g
+         id="g79-3-6"
+         transform="translate(-128,-1512.5)"
+         style="display:inline"
+         inkscape:label="orange-w">
+        <rect
+           style="fill:#f09f1f;fill-opacity:1;stroke:none;stroke-width:7.99999;stroke-dasharray:none;stroke-opacity:1"
+           id="rect78-4-1"
+           width="128"
+           height="128"
+           x="512"
+           y="1512.5" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke-width:9.93743;stroke-dasharray:none"
+           x="574.26746"
+           y="1397.2034"
+           id="text1-46-5"
+           transform="scale(0.89331194,1.1194298)"><tspan
+             sodipodi:role="line"
+             id="tspan1-0-4"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:43.592px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.93743"
+             x="574.26746"
+             y="1397.2034">ORANGE</tspan></text>
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:9.55562;stroke-dasharray:none"
+           x="549.75421"
+           y="1522.2839"
+           id="text1-4-2-1-9"
+           transform="scale(0.93958091,1.0643043)"><tspan
+             sodipodi:role="line"
+             id="tspan1-2-8-8-7"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:41.9172px;font-family:Bahnschrift;-inkscape-font-specification:'Bahnschrift, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:9.55562"
+             x="549.75421"
+             y="1522.2839">West</tspan></text>
+        <g
+           id="g30-24-3-4-3"
+           transform="matrix(1.4476867,0,0,1.4476867,460.65408,1483.0426)">
+          <path
+             style="fill:#ffffff;fill-opacity:1;stroke-width:6.01033;stroke-dasharray:none"
+             d="M 101.78025,94.949677 118.35843,83.897562 101.78025,72.845446 Z"
+             id="path39-6-1-9-7"
+             sodipodi:nodetypes="cccc" />
+        </g>
+      </g>
+      <g
+         id="g1"
+         transform="matrix(1.3333333,0,0,1.3333333,234.66667,-1672)"
+         inkscape:label="_red">
+        <rect
+           style="fill:#f72f47;fill-opacity:1;stroke-width:0.1875"
+           id="rect1-8"
+           width="96"
+           height="96"
+           x="15.999999"
+           y="1350" />
+        <text
+           xml:space="preserve"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:36.4566px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;display:inline;fill:#ffffff;fill-opacity:1;stroke-width:8.3109;stroke-dasharray:none"
+           x="35.089634"
+           y="1343.6132"
+           id="text2-9"
+           transform="scale(0.96941787,1.0315469)"><tspan
+             sodipodi:role="line"
+             id="tspan2-2"
+             style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:36.4566px;font-family:Consolas;-inkscape-font-specification:'Consolas, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#ffffff;fill-opacity:1;stroke-width:8.3109"
+             x="35.089634"
+             y="1343.6132">RED</tspan></text>
+        <g
+           id="g30-24"
+           transform="matrix(1.085765,0,0,1.085765,-4.5094356,1339.907)">
+          <path
+             style="fill:#ffffff;fill-opacity:1;stroke-width:6.01033;stroke-dasharray:none"
+             d="m 59.644071,94.949678 -24.17651,-19.341205 24.17651,-19.3412 V 70.082418 H 90.728137 V 81.134533 H 59.644071 Z"
+             id="path39-6"
+             sodipodi:nodetypes="cccccccc" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <metadata
+     id="metadata4">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-nc-sa/4.0/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-nc-sa/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:prohibits
+           rdf:resource="http://creativecommons.org/ns#CommercialUse" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>
